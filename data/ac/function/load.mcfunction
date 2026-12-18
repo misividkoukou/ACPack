@@ -22,7 +22,8 @@ scoreboard objectives add trigger.particle.int dummy
 
 scoreboard objectives remove trigger.particle
 scoreboard objectives add trigger.particle trigger
-
+#允许使用生成地狱传送门框架
+scoreboard objectives add can_use_nether_portal_summon dummy
 #tp
 scoreboard objectives remove patrol
 scoreboard objectives add patrol dummy

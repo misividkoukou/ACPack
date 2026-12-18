@@ -19,3 +19,4 @@ execute if score @s trigger matches 10..20 run function ac:display/set_mode
 
 execute if score @s trigger matches 21 run function ac:ops/spectator
 execute if score @s trigger matches 22 run function ac:ops/survival
+execute if score @s trigger matches 23 run function ac:ops/nether_portal
